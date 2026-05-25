@@ -1,0 +1,191 @@
+export default function Portfolio() {
+  const skills = [
+    'HTML',
+    'CSS',
+    'JavaScript',
+    'UI/UX Design',
+    'Frontend Development',
+    'Python',
+    'Java',
+    'NLP Basics',
+    'Web Development',
+  ];
+
+  const coreSubjects = [
+    'Computer Networks (CN)',
+    'Database Management System (DBMS)',
+    'Software Engineering (SE)',
+    'Operating System (OS)',
+  ];
+
+  const projects = [
+    {
+      title: 'Coffee Shop UI/UX Design',
+      description:
+        'Designed a modern coffee shop website UI/UX using Figma with responsive layouts and interactive user experience.',
+    },
+    {
+      title: 'Personal Portfolio Website',
+      description:
+        'Built a responsive portfolio website using HTML, CSS, and JavaScript to showcase projects and skills.',
+    },
+    {
+      title: 'Face Detection using OpenCV',
+      description:
+        'Developed a face detection system using Python and OpenCV for real-time facial recognition.',
+    },
+  ];
+
+  return (
+    <div className="min-h-screen bg-black text-white font-sans">
+      {/* Hero Section */}
+      <section className="min-h-screen flex flex-col justify-center items-center text-center px-6 bg-gradient-to-b from-black via-gray-900 to-black">
+        <div className="animate-pulse text-pink-500 text-sm tracking-[0.3em] uppercase mb-4">
+          Welcome To My Portfolio
+        </div>
+
+        <h1 className="text-5xl md:text-7xl font-bold mb-4">
+          Vallala <span className="text-pink-500">Pooja Rani</span>
+        </h1>
+
+        <p className="text-xl md:text-2xl text-gray-300 max-w-2xl">
+          Student | Frontend Developer | UI/UX Designer | Web Developer
+        </p>
+
+        <div className="flex gap-4 mt-8 flex-wrap justify-center">
+          <a
+            href="https://github.com/"
+            target="_blank"
+            className="bg-pink-500 hover:bg-pink-600 transition px-6 py-3 rounded-2xl shadow-lg"
+          >
+            GitHub
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/vallala-pooja-rani-41328b2a7"
+            target="_blank"
+            className="border border-pink-500 hover:bg-pink-500 transition px-6 py-3 rounded-2xl"
+          >
+            LinkedIn
+          </a>
+        </div>
+      </section>
+
+      {/* About */}
+      <section className="py-20 px-6 md:px-20">
+        <div className="max-w-5xl mx-auto">
+          <h2 className="text-4xl font-bold mb-8 text-pink-500">About Me</h2>
+
+          <div className="bg-gray-900 rounded-3xl p-8 shadow-2xl border border-gray-800">
+            <p className="text-lg text-gray-300 leading-8">
+              I am a passionate student interested in Frontend Development,
+              UI/UX Design, and Web Development. I enjoy building responsive
+              and modern websites using HTML, CSS, JavaScript, and design tools
+              like Figma. I also have knowledge in Python, Java, and NLP basics.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Skills */}
+      <section className="py-20 px-6 md:px-20 bg-gray-950">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-4xl font-bold mb-10 text-pink-500">Skills</h2>
+
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-5">
+            {skills.map((skill, index) => (
+              <div
+                key={index}
+                className="bg-gray-900 p-5 rounded-2xl text-center hover:scale-105 transition border border-gray-800"
+              >
+                {skill}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Core Subjects */}
+      <section className="py-20 px-6 md:px-20">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-4xl font-bold mb-10 text-pink-500">
+            Core Subjects
+          </h2>
+
+          <div className="grid md:grid-cols-2 gap-6">
+            {coreSubjects.map((subject, index) => (
+              <div
+                key={index}
+                className="bg-gray-900 p-6 rounded-2xl border border-gray-800"
+              >
+                <h3 className="text-xl font-semibold">{subject}</h3>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Projects */}
+      <section className="py-20 px-6 md:px-20 bg-gray-950">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-4xl font-bold mb-10 text-pink-500">Projects</h2>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {projects.map((project, index) => (
+              <div
+                key={index}
+                className="bg-gray-900 rounded-3xl p-6 border border-gray-800 hover:scale-105 transition duration-300 shadow-xl"
+              >
+                <h3 className="text-2xl font-semibold mb-4 text-pink-400">
+                  {project.title}
+                </h3>
+
+                <p className="text-gray-300 leading-7">
+                  {project.description}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Contact */}
+      <section className="py-20 px-6 md:px-20">
+        <div className="max-w-4xl mx-auto text-center">
+          <h2 className="text-4xl font-bold mb-8 text-pink-500">
+            Contact Me
+          </h2>
+
+          <div className="bg-gray-900 rounded-3xl p-10 border border-gray-800">
+            <p className="text-gray-300 text-lg mb-6">
+              Feel free to connect with me through GitHub and LinkedIn.
+            </p>
+
+            <div className="flex justify-center gap-6 flex-wrap">
+              <a
+                href="https://github.com/"
+                target="_blank"
+                className="bg-pink-500 hover:bg-pink-600 transition px-6 py-3 rounded-2xl"
+              >
+                GitHub
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/vallala-pooja-rani-41328b2a7"
+                target="_blank"
+                className="border border-pink-500 hover:bg-pink-500 transition px-6 py-3 rounded-2xl"
+              >
+                LinkedIn
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="text-center py-8 border-t border-gray-800 text-gray-500">
+        © 2026 Vallala Pooja Rani. All Rights Reserved.
+      </footer>
+    </div>
+  );
+}
